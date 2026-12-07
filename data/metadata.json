@@ -1,0 +1,42 @@
+{
+  "name": "Mapa de Logradouros, Bairros e Perímetro de  Serra Talhada/PE",
+  "description": "Prefeitura Municipal de Serra Talhada/PE\nSecretaria de Finanças\nSecretaria Executiva da Receita Municipal\nGerência de Georreferenciamento",
+  "source_url": "https://www.google.com/maps/d/kml?mid=1c2ju_HcCjBugKl4mwtXQ9lET2bHofd1O",
+  "layers": [
+    {
+      "name": "BAIRROS",
+      "file": "layers/bairros.geojson",
+      "feature_count": 14
+    },
+    {
+      "name": "LOTEAMENTOS",
+      "file": "layers/loteamentos.geojson",
+      "feature_count": 32
+    },
+    {
+      "name": "LOGRADOUROS",
+      "file": "layers/logradouros.geojson",
+      "feature_count": 1241
+    },
+    {
+      "name": "PERÍMETRO URBANO",
+      "file": "layers/perimetro-urbano.geojson",
+      "feature_count": 1
+    },
+    {
+      "name": "DISTRITOS",
+      "file": "layers/distritos.geojson",
+      "feature_count": 9
+    },
+    {
+      "name": "MUNICÍPIO",
+      "file": "layers/municipio.geojson",
+      "feature_count": 1
+    },
+    {
+      "name": "MUNICÍPIOS LIMÍTROFES",
+      "file": "layers/municipios-limitrofes.geojson",
+      "feature_count": 11
+    }
+  ]
+}
