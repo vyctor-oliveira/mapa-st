@@ -21,13 +21,15 @@ Monitoramento diário automático via [git scraping](https://simonwillison.net/2
 
 Os arquivos ficam em [`data/layers/`](data/layers/) (com índice em [`data/metadata.json`](data/metadata.json)):
 
-- `data/layers/bairros.geojson`
-- `data/layers/loteamentos.geojson`
-- `data/layers/logradouros.geojson`
-- `data/layers/perimetro-urbano.geojson`
-- `data/layers/distritos.geojson`
-- `data/layers/municipio.geojson`
-- `data/layers/municipios-limitrofes.geojson`
+| Camada | GeoJSON | Visualizar |
+| --- | --- | --- |
+| BAIRROS | [`bairros.geojson`](data/layers/bairros.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/bairros.geojson) |
+| LOTEAMENTOS | [`loteamentos.geojson`](data/layers/loteamentos.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/loteamentos.geojson) |
+| LOGRADOUROS | [`logradouros.geojson`](data/layers/logradouros.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/logradouros.geojson) |
+| PERÍMETRO URBANO | [`perimetro-urbano.geojson`](data/layers/perimetro-urbano.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/perimetro-urbano.geojson) |
+| DISTRITOS | [`distritos.geojson`](data/layers/distritos.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/distritos.geojson) |
+| MUNICÍPIO | [`municipio.geojson`](data/layers/municipio.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/municipio.geojson) |
+| MUNICÍPIOS LIMÍTROFES | [`municipios-limitrofes.geojson`](data/layers/municipios-limitrofes.geojson) | [Abrir no GeoLibre](https://web.geolibre.app/?data=https://raw.githubusercontent.com/vyctor-oliveira/mapa-st/refs/heads/main/data/layers/municipios-limitrofes.geojson) |
 
 ## Execução local
 
